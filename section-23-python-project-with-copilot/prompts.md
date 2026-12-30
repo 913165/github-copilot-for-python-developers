@@ -107,7 +107,7 @@ In Tool Shed, is 409 the right status code for a tool that does not exist? One s
 Make this small change: in services.py a class NotFoundError(ShedError), used if the member or the tool does not exist. In main.py the handler of ShedError answers 404 for a NotFoundError, and 409 for all other ones.
 
 Your turn:
-A tool with an empty name, is that possible? A name needs two letters!.
+A tool with an empty name, is that possible? A name needs two letters!
 
 Start it: fastapi dev shed/main.py
 
@@ -151,7 +151,7 @@ Why do we use textContent and not innerHTML for the name of a tool? Show a dange
 Make the page shed/static/index.html a bit nicer, only with CSS: every tool is a card with round corners, the button is green, the word Lent is grey, no bullet points, a light background. The HTML and the script stay the same.
 
 Your turn:
-The button for bringing a tool back. The service can do it already!.
+The button for bringing a tool back. The service can do it already!
 
 The finished program is shed/static/index.html in this folder.
 ```
@@ -225,7 +225,7 @@ For Tool Shed: ruff check . finds 12 small things, for example UP017 datetime.UT
 ruff wants to delete this line in shed/db.py, because it is unused: from shed.models import Loan, Member, Tool. What happens to make_tables(), if the line is gone, and how do I keep it?
 
 Your turn:
-Build your own Tool Shed. Books, games, seats in a car!.
+Build your own Tool Shed. Books, games, seats in a car!
 
 two_clicks.py needs MySQL. SQLite does not know these locks. Write the address into DATABASE_URL first.
 look_tables.py shows the tables that SQLModel knows.

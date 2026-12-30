@@ -1,0 +1,2 @@
+DB_USER=plant_user
+DB_PASSWORD=write-your-own-password-here

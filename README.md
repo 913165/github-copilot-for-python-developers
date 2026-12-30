@@ -13,6 +13,7 @@ The programs and the Copilot prompts of the course, one folder for each section.
 | 8. Classes and Objects | [section-08-classes-and-objects](section-08-classes-and-objects) | 40 |
 | 9. Modules and Projects | [section-09-modules-and-projects](section-09-modules-and-projects) | 19 |
 | 10. Files and Data | [section-10-files-and-data](section-10-files-and-data) | 32 |
+| 11. Databases with MySQL | [section-11-databases-with-mysql](section-11-databases-with-mysql) | 27 |
 
 New sections are added step by step.
 

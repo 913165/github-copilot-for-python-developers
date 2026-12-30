@@ -256,7 +256,7 @@ Copilot trick, is-a or has-a? (Ask mode):
 Is it is-a or has-a? Car and engine, cat and animal, library and book, guitar and instrument, phone and battery. One short line for each pair, no other text. Do not create a file.
 
 Your turn:
-A phone, a smart phone, and a camera: parent or value?.
+A phone, a smart phone, and a camera: parent or value?
 
 The finished programs are vehicles.py, staff.py, house.py and kitchen.py in this folder.
 ```

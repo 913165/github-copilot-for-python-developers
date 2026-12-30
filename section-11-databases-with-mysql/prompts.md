@@ -349,7 +349,7 @@ Copilot trick, play the power cut in your head (Ask mode):
 Look at my steps: 1. read the credit of Emma, 2. take 20 from Emma, 3. add 20 to Jack, 4. write a line into the table history. What can go wrong between the steps? A small table with after step, what can go wrong, and what the customer sees, in at most eight words each. Do not create a file, and do not run anything.
 
 Your turn:
-Give more credit than Emma has: do the numbers still fit?.
+Give more credit than Emma has: do the numbers still fit?
 
 Needs MySQL, the database bike_rental and your own .env file with DB_USER and DB_PASSWORD (see env_example.txt).
 

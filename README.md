@@ -24,6 +24,7 @@ The programs and the Copilot prompts of the course, one folder for each section.
 | 19. Copilot in the Terminal | [section-19-copilot-in-the-terminal](section-19-copilot-in-the-terminal) | 4 |
 | 20. Going Live | [section-20-going-live](section-20-going-live) | 8 |
 | 21. Terraform with Copilot | [section-21-terraform-with-copilot](section-21-terraform-with-copilot) | 5 |
+| 22. Copilot for Bigger Projects | [section-22-copilot-for-bigger-projects](section-22-copilot-for-bigger-projects) | 11 |
 
 New sections are added step by step.
 

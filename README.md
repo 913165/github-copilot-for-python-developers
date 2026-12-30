@@ -1,0 +1,26 @@
+# GitHub Copilot for Python Developers
+
+The programs and the Copilot prompts of the course, one folder for each section.
+
+| Section | Folder | Programs |
+|---|---|---|
+| 2. Setup Environment | [section-02-setup-environment](section-02-setup-environment) | 1 |
+| 3. Working with Copilot | [section-03-working-with-copilot](section-03-working-with-copilot) | 7 |
+| 4. Python Basics | [section-04-python-basics](section-04-python-basics) | 35 |
+
+New sections are added step by step.
+
+## What you need
+
+- [Python](https://www.python.org/downloads/)
+- [PyCharm](https://www.jetbrains.com/pycharm/download/)
+- The [GitHub Copilot plugin](https://plugins.jetbrains.com/plugin/17718-github-copilot) and a GitHub account
+
+## How to use it
+
+1. Click **Code**, then **Download ZIP**, and unpack it.
+2. In PyCharm choose **File > Open**, and open the folder.
+3. Open a program, and click **Run**.
+4. The prompts are in the file `prompts.md` of every section.
+
+Try the prompt yourself first, and then compare your program with this one.

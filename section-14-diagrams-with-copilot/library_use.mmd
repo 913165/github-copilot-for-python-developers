@@ -1,0 +1,14 @@
+flowchart LR
+    Member((Member))
+    Librarian((Librarian))
+    Search([Search for a book])
+    Borrow([Borrow a book])
+    Return([Return a book])
+    Add([Add a book])
+    Remove([Remove a book])
+
+    Member --> Search
+    Member --> Borrow
+    Member --> Return
+    Librarian --> Add
+    Librarian --> Remove

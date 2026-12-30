@@ -1,0 +1,8 @@
+stateDiagram-v2
+    [*] --> Planned
+    Planned --> Confirmed : confirm
+    Planned --> Cancelled : cancel
+    Confirmed --> Cancelled : cancel
+    Confirmed --> Finished : meeting ends
+    Cancelled --> [*]
+    Finished --> [*]

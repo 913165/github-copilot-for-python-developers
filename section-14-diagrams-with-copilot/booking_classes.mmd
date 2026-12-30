@@ -1,0 +1,31 @@
+classDiagram
+    class Employee {
+        +name: str
+        +email: str
+    }
+    class Room {
+        +name: str
+        +seats: int
+    }
+    class Booking {
+        +room: Room
+        +employee: Employee
+        +day: date
+        +hour: time
+        +guests: list~Employee~
+        +status: BookingStatus
+        +confirm()
+        +cancel()
+    }
+    class BookingStatus {
+        <<enumeration>>
+        PLANNED
+        CONFIRMED
+        CANCELLED
+        FINISHED
+    }
+
+    Booking --> Room : room
+    Booking --> Employee : booked by
+    Booking --> Employee : guests
+    Booking --> BookingStatus : status

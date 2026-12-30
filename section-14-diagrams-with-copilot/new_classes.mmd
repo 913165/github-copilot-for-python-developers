@@ -1,0 +1,15 @@
+classDiagram
+    class Book {
+        +title
+        +author
+        +lent_to
+        +pages
+    }
+    class Member {
+        +name
+        +books
+        +borrow(book)
+        +give_back(book)
+    }
+
+    Member --> Book : borrows

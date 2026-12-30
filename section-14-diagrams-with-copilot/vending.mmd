@@ -1,0 +1,7 @@
+flowchart TD
+    A[Insert a coin] --> B[Choose a drink]
+    B --> C{Enough money?}
+    C -- No --> D[Ask for another coin]
+    D --> C
+    C -- Yes --> E[Give the drink]
+    E --> F[Give the change]

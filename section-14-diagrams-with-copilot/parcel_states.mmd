@@ -1,0 +1,11 @@
+stateDiagram-v2
+    [*] --> Created
+    Created --> OnTheWay
+    OnTheWay --> Delivered : Delivered at home
+    OnTheWay --> ParcelShop : Nobody home
+    ParcelShop --> Delivered : Picked up
+    ParcelShop --> Returned : After 7 days
+    OnTheWay --> Lost : Cannot be found
+    Lost --> [*]
+    Delivered --> [*]
+    Returned --> [*]

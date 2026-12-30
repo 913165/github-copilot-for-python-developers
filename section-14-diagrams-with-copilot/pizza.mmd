@@ -1,0 +1,16 @@
+sequenceDiagram
+    actor Customer
+    participant Website
+    participant Bank
+    participant Kitchen
+
+    Customer->>Website: Place order
+    Website->>Bank: Request payment
+    alt Payment approved
+        Bank-->>Website: Approved
+        Website->>Kitchen: Send order
+        Website-->>Customer: Send delivery time
+    else Payment declined
+        Bank-->>Website: Declined
+        Website-->>Customer: Report payment failure
+    end

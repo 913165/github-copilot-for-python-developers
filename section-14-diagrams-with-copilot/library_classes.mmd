@@ -1,0 +1,19 @@
+classDiagram
+    class Book {
+        +title
+        +author
+        +lent_to
+    }
+    class Member {
+        +name
+        +books
+        +borrow(book)
+    }
+    class Library {
+        +books
+        +add(book)
+    }
+
+    Book --> Member : lent to
+    Member --> Book : borrows
+    Library --> Book : contains

@@ -5,8 +5,8 @@ Every program is one small file. Open it in PyCharm and click **Run**.
 | Lecture | Programs |
 |---|---|
 | 1. Introduction | [`two_clerks.py`](two_clerks.py) |
-| 2. Installing MySQL | [`setup.sql`](setup.sql) |
-| 3. Connecting from Python | [`check_db.py`](check_db.py), [`db.py`](db.py), [`env_example.txt`](env_example.txt), [`hello_db.py`](hello_db.py) |
+| 2. Installing MySQL | [`setup.sql`](setup.sql) (start it one time in the MySQL client) |
+| 3. Connecting from Python | [`check_db.py`](check_db.py), [`db.py`](db.py), [`env_example.txt`](env_example.txt) (write your own password, and rename it to .env), [`hello_db.py`](hello_db.py) |
 | 4. Adding and Reading Records | [`add_bikes.py`](add_bikes.py), [`add_one.py`](add_one.py), [`create_bikes.py`](create_bikes.py), [`customers.sql`](customers.sql), [`find_bike.py`](find_bike.py), [`show_bikes.py`](show_bikes.py) |
 | 5. Changing and Deleting | [`big_eraser.py`](big_eraser.py), [`change_price.py`](change_price.py), [`delete_bike.py`](delete_bike.py) |
 | 6. Safe Queries | [`find_customer.py`](find_customer.py), [`sample_data.sql`](sample_data.sql), [`search.py`](search.py), [`sort_bikes.py`](sort_bikes.py) |

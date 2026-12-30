@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "lunch": {
+      "command": "C:/Users/Student/PycharmProjects/Hello/.venv/Scripts/python.exe",
+      "args": [
+        "C:/Users/Student/PycharmProjects/Hello/lunch_mcp.py"
+      ]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+SECRET_KEY=write-your-own-key-here
+DB_PASSWORD=write-your-own-password-here
+DB_ROOT_PASSWORD=write-another-password-here

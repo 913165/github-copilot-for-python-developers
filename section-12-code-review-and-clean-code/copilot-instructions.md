@@ -1,0 +1,6 @@
+- Use whole English words for names.
+- Give each function one job.
+- Keep functions to 15 lines or fewer.
+- Use Decimal for all money.
+- Do not print inside functions that calculate.
+- Make every error message say what the user can do.

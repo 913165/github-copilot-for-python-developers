@@ -18,6 +18,7 @@ The programs and the Copilot prompts of the course, one folder for each section.
 | 13. Testing with pytest | [section-13-testing-with-pytest](section-13-testing-with-pytest) | 24 |
 | 14. Diagrams with Copilot | [section-14-diagrams-with-copilot](section-14-diagrams-with-copilot) | 5 |
 | 15. Doing Many Things at Once | [section-15-doing-many-things-at-once](section-15-doing-many-things-at-once) | 16 |
+| 16. Web Services with FastAPI | [section-16-web-services-with-fastapi](section-16-web-services-with-fastapi) | 30 |
 
 New sections are added step by step.
 

@@ -1,0 +1,6 @@
+I saw a fox.
+
+ 
+This is a very long test line, written to check that the diary program can read and display long entries without cutting them off or changing their contents. It continues here to make the line long enough for a useful test, with plenty of ordinary words and punctuation to read.
+Café and über are written with accented letters: é and ü.
+A FOX crossed the road.

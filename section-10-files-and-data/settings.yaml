@@ -1,0 +1,11 @@
+name: Corner Cafe
+open: true
+# Maximum number of guests
+max_guests: -5
+opening_hours:
+  from: 8
+  to: 18
+drinks:
+  - Coffee
+  - Tea
+  - Hot chocolate

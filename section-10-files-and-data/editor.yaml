@@ -1,0 +1,11 @@
+# Color scheme used by the app
+theme: dark
+
+# Minutes between automatic saves
+autosave_minutes: 5
+
+backup:
+  # Whether backups are enabled
+  "on": true
+  # Number of backups to keep
+  keep: 3

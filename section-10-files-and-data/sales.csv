@@ -1,0 +1,11 @@
+date,product,count,price
+2026-12-01,backpack,2,49.90
+2026-12-01,water bottle,5,12.50
+2026-12-02,tent,1,189.00
+2026-12-02,backpack,,49.90
+2026-12-03,water bottle,3,12.50
+2026-12-03,sleeping bag,2,75.00
+2026-12-04,backpack,-1,49.90
+2026-12-04,tent,2,189.00
+2026-12-05,water bottle,ten,12.50
+2026-12-05,backpack,1,49.90

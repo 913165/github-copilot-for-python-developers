@@ -17,6 +17,7 @@ class PlantBase(SQLModel):
     name: str = Field(min_length=2, max_length=60, unique=True)
     price: Decimal = Field(gt=0, max_digits=8, decimal_places=2)
     stock: int = Field(default=0, ge=0)
+    sunny: bool = False
     grower_id: int = Field(foreign_key="grower.id")
 
 

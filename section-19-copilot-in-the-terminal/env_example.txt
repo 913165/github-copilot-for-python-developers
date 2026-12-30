@@ -1,0 +1,2 @@
+LIBRARY_USER=library_user
+LIBRARY_PASSWORD=write-your-own-password-here

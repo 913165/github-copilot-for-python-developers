@@ -1,0 +1,2 @@
+guests = ["Emma"]
+print(guests)

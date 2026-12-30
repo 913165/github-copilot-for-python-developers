@@ -9,6 +9,7 @@ The programs and the Copilot prompts of the course, one folder for each section.
 | 4. Python Basics | [section-04-python-basics](section-04-python-basics) | 35 |
 | 5. Lists, Dictionaries and Sets | [section-05-lists-dictionaries-and-sets](section-05-lists-dictionaries-and-sets) | 40 |
 | 6. Functions | [section-06-functions](section-06-functions) | 37 |
+| 7. Errors and Debugging | [section-07-errors-and-debugging](section-07-errors-and-debugging) | 22 |
 
 New sections are added step by step.
 

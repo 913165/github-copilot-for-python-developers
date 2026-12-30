@@ -8,6 +8,7 @@ The programs and the Copilot prompts of the course, one folder for each section.
 | 3. Working with Copilot | [section-03-working-with-copilot](section-03-working-with-copilot) | 7 |
 | 4. Python Basics | [section-04-python-basics](section-04-python-basics) | 35 |
 | 5. Lists, Dictionaries and Sets | [section-05-lists-dictionaries-and-sets](section-05-lists-dictionaries-and-sets) | 40 |
+| 6. Functions | [section-06-functions](section-06-functions) | 37 |
 
 New sections are added step by step.
 

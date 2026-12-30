@@ -302,7 +302,7 @@ What I typed, what I got, what I expected, and the reason.
 Your turn:
 Repair the car park, so that -1 shows a message.
 
-Copilot can answer a little differently each time, so you may see other mistakes than. The three steps stay the same.
+Copilot can answer a little differently each time, so you may see other mistakes than here. The three steps stay the same.
 
 The finished programs are parking.py and rating.py in this folder.
 ```

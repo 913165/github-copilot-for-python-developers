@@ -330,7 +330,7 @@ Copilot trick, what would the owner ask next? (Ask mode):
 Look at report.json and report.py. What would the owner of a small shop ask next? Give me three short questions that this data can answer, and one that it cannot answer. No code. Do not change any file, and do not run anything.
 
 Your turn:
-Two sales files: which product sells better this week?.
+Two sales files: which product sells better this week?
 
 The finished programs are read_sales.py, try_read.py, report.py and sales.csv in this folder.
 ```

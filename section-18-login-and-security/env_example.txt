@@ -1,0 +1,5 @@
+DB_USER=plant_user
+DB_PASSWORD=write-your-own-password-here
+GATE_USER=Emma
+GATE_PASSWORD=write-your-own-password-here
+SECRET_KEY=write-your-own-key-here

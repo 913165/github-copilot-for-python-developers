@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tool Shed</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      max-width: 600px;
+      margin: auto;
+      padding: 1rem;
+      background: #f3f5f2;
+    }
+
+    input, button {
+      font: inherit;
+      padding: 0.6rem;
+      margin: 0.3rem 0;
+    }
+
+    input {
+      display: block;
+      box-sizing: border-box;
+      width: 100%;
+    }
+
+    button {
+      background: #237a3b;
+      color: white;
+      border: 0;
+      border-radius: 0.5rem;
+      cursor: pointer;
+    }
+
+    #tools {
+      list-style: none;
+      padding: 0;
+    }
+
+    #tools li {
+      margin: 1rem 0;
+      padding: 1rem;
+      background: white;
+      border-radius: 0.75rem;
+    }
+
+    #tools li span {
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <h1>Tool Shed</h1>
+
+  <form id="login">
+    <input name="username" type="email" placeholder="Email" required>
+    <input name="password" type="password" placeholder="Password" required>
+    <button type="submit">Log in</button>
+  </form>
+
+  <p id="message" role="status"></p>
+  <h2>Tools</h2>
+  <ul id="tools"></ul>
+
+  <script>
+    let token = "";
+    const message = document.querySelector("#message");
+    const tools = document.querySelector("#tools");
+
+    async function request(url, options = {}) {
+      const response = await fetch(url, options);
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(typeof data.detail === "string" ? data.detail : "Request failed");
+      }
+      return data;
+    }
+
+    async function loadTools() {
+      const items = await request("/tools");
+      tools.replaceChildren();
+
+      for (const tool of items) {
+        const item = document.createElement("li");
+        const name = document.createElement("strong");
+        const description = document.createElement("p");
+
+        name.textContent = tool.name;
+        description.textContent = tool.description;
+        item.append(name, description);
+
+        if (tool.is_free) {
+          const button = document.createElement("button");
+          button.textContent = "Borrow";
+          button.addEventListener("click", async () => {
+            if (!token) {
+              message.textContent = "Please log in first.";
+              return;
+            }
+
+            try {
+              await request(`/tools/${encodeURIComponent(tool.id)}/borrow`, {
+                method: "POST",
+                headers: { Authorization: `Bearer ${token}` }
+              });
+              message.textContent = "Tool borrowed.";
+              await loadTools();
+            } catch (error) {
+              message.textContent = error.message;
+            }
+          });
+          item.append(button);
+        } else {
+          const status = document.createElement("span");
+          status.textContent = "Lent";
+          item.append(status);
+        }
+
+        tools.append(item);
+      }
+    }
+
+    document.querySelector("#login").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      token = "";
+
+      try {
+        const data = await request("/token", {
+          method: "POST",
+          body: new URLSearchParams(new FormData(event.currentTarget))
+        });
+        token = data.access_token;
+        event.target.reset();
+        message.textContent = "Logged in.";
+      } catch (error) {
+        message.textContent = error.message;
+      }
+    });
+
+    loadTools().catch((error) => {
+      message.textContent = error.message;
+    });
+  </script>
+</body>
+</html>

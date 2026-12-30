@@ -15,6 +15,7 @@ The programs and the Copilot prompts of the course, one folder for each section.
 | 10. Files and Data | [section-10-files-and-data](section-10-files-and-data) | 32 |
 | 11. Databases with MySQL | [section-11-databases-with-mysql](section-11-databases-with-mysql) | 27 |
 | 12. Code Review and Clean Code | [section-12-code-review-and-clean-code](section-12-code-review-and-clean-code) | 15 |
+| 13. Testing with pytest | [section-13-testing-with-pytest](section-13-testing-with-pytest) | 24 |
 
 New sections are added step by step.
 

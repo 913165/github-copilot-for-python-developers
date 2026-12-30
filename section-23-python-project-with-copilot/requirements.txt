@@ -1,0 +1,6 @@
+fastapi[standard]
+sqlmodel
+pydantic-settings
+mysql-connector-python
+pwdlib[argon2]
+pyjwt

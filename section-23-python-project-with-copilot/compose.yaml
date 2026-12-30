@@ -1,0 +1,30 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: "mysql+mysqlconnector://shed_user:${DB_PASSWORD:?Set DB_PASSWORD in .env}@db:3306/shed"
+      SECRET_KEY: "${SECRET_KEY:?Set SECRET_KEY in .env}"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: mysql:9.7
+    environment:
+      MYSQL_DATABASE: shed
+      MYSQL_USER: shed_user
+      MYSQL_PASSWORD: "${DB_PASSWORD:?Set DB_PASSWORD in .env}"
+      MYSQL_ROOT_PASSWORD: "${DB_ROOT_PASSWORD:?Set DB_ROOT_PASSWORD in .env}"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "MYSQL_PWD=\"$$MYSQL_ROOT_PASSWORD\" mysqladmin ping -h 127.0.0.1 -u root --silent"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+volumes:
+  mysql_data:

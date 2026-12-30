@@ -1,0 +1,5 @@
+perro,dog
+gato,cat
+casa,house
+sol,sun
+agua,water

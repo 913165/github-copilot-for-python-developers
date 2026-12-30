@@ -1,0 +1,2 @@
+DB_USER=bike_user
+DB_PASSWORD=write-your-own-password-here

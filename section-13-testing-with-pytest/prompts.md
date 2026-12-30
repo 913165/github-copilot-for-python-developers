@@ -191,7 +191,7 @@ Copilot trick, test the bad day (Agent mode):
 Write one test for weather.py: the internet is down, so requests.get raises requests.ConnectionError. The function clothes must not hide the error. Use monkeypatch. Short and simple for a beginner, no type hints, no docstrings and no comments.
 
 Your turn:
-Exactly ten degrees: what do you expect?.
+Exactly ten degrees: what do you expect?
 
 Install the library first: pip install requests. The address in weather.py is only an example.
 

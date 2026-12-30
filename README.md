@@ -16,6 +16,8 @@ The programs and the Copilot prompts of the course, one folder for each section.
 | 11. Databases with MySQL | [section-11-databases-with-mysql](section-11-databases-with-mysql) | 27 |
 | 12. Code Review and Clean Code | [section-12-code-review-and-clean-code](section-12-code-review-and-clean-code) | 15 |
 | 13. Testing with pytest | [section-13-testing-with-pytest](section-13-testing-with-pytest) | 24 |
+| 14. Diagrams with Copilot | [section-14-diagrams-with-copilot](section-14-diagrams-with-copilot) | 5 |
+| 15. Doing Many Things at Once | [section-15-doing-many-things-at-once](section-15-doing-many-things-at-once) | 16 |
 
 New sections are added step by step.
 

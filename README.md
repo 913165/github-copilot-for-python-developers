@@ -22,6 +22,7 @@ The programs and the Copilot prompts of the course, one folder for each section.
 | 17. FastAPI with a Database | [section-17-fastapi-with-a-database](section-17-fastapi-with-a-database) | 21 |
 | 18. Login and Security | [section-18-login-and-security](section-18-login-and-security) | 26 |
 | 19. Copilot in the Terminal | [section-19-copilot-in-the-terminal](section-19-copilot-in-the-terminal) | 4 |
+| 20. Going Live | [section-20-going-live](section-20-going-live) | 8 |
 
 New sections are added step by step.
 

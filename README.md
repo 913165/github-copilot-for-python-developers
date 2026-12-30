@@ -14,6 +14,7 @@ The programs and the Copilot prompts of the course, one folder for each section.
 | 9. Modules and Projects | [section-09-modules-and-projects](section-09-modules-and-projects) | 19 |
 | 10. Files and Data | [section-10-files-and-data](section-10-files-and-data) | 32 |
 | 11. Databases with MySQL | [section-11-databases-with-mysql](section-11-databases-with-mysql) | 27 |
+| 12. Code Review and Clean Code | [section-12-code-review-and-clean-code](section-12-code-review-and-clean-code) | 15 |
 
 New sections are added step by step.
 

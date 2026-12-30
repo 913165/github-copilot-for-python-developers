@@ -124,7 +124,7 @@ Copilot trick, know the difference (Ask mode):
 Ruff finds unused imports and long lines. What does Ruff not find, but a code review does? Three points, at most eight words each. Do not create a file, and do not run anything.
 
 Your turn:
-Ruff check on your oldest program: how many points?.
+Ruff check on your oldest program: how many points?
 
 Install Ruff first: pip install ruff
 Then: ruff check messy_before.py, ruff check --fix messy_before.py, ruff format messy_before.py

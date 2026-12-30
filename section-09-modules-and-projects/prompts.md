@@ -126,7 +126,7 @@ Copilot trick, do not repair it, make a new one (Agent mode):
 My virtual environment .venv is broken. I am on Windows with PowerShell, and I have a requirements.txt. Give me the four commands: delete the folder, make it new, activate it, and install everything again. A very short comment for each line. Do not run anything, and do not create a file.
 
 Your turn:
-Run where_am_i.py in two projects: is the path different?.
+Run where_am_i.py in two projects: is the path different?
 
 Works in PowerShell on Windows. The commands are of this lecture.
 

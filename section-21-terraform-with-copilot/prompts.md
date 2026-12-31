@@ -83,7 +83,7 @@ cloud-init.yaml for my new Ubuntu server: update the package list, install git, 
 terraform apply stops with: PlatformImageNotFound: The platform image Canonical:0001-com-ubuntu-server-noble:24_04-lts:latest is not available. Which two lines in source_image_reference are wrong for Ubuntu 24.04, and how do I look for the right names with az? One short sentence, the two lines, and one command. Do not change a file, and do not run anything.
 
 6. The repair (Agent mode):
-The list of Azure shows offer ubuntu-24_04-lts and sku server for Canonical in West Europe. Correct only the source_image_reference block of my vm.tf. Short and simple for a beginner, no docstrings and no comments. Do not run it. Show the whole code in your answer.
+The list of Azure shows offer ubuntu-24_04-lts and sku server for Canonical in Germany West Central. Correct only the source_image_reference block of my vm.tf. Short and simple for a beginner, no docstrings and no comments. Do not run it. Show the whole code in your answer.
 
 Your turn:
 Change the size, and only make a plan. Which sign do you see?

@@ -2,7 +2,7 @@ resource "azurerm_linux_virtual_machine" "lunch" {
   name                            = "${var.name}-vm"
   resource_group_name             = azurerm_resource_group.lunch.name
   location                        = azurerm_resource_group.lunch.location
-  size                            = "Standard_B2s"
+  size                            = "Standard_D2als_v6"
   admin_username                  = "emma"
   disable_password_authentication = true
   network_interface_ids           = [azurerm_network_interface.lunch.id]

@@ -13,7 +13,7 @@ provider "azurerm" {
 
 variable "location" {
   type    = string
-  default = "westeurope"
+  default = "germanywestcentral"
 }
 
 variable "name" {

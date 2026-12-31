@@ -68,13 +68,13 @@ The finished program is menu/main.tf in this folder.
 
 ```text
 1. main.tf (Agent mode):
-A small virtual machine on Azure with Terraform, provider hashicorp/azurerm version 4, for Ubuntu 24.04. First only the file main.tf with the terraform block, the provider with features, and the variables location (westeurope), name (lunch) and my_ip, without a default for my_ip. Short and simple for a beginner, no docstrings and no comments. Do not run it. Show the whole code in your answer.
+A small virtual machine on Azure with Terraform, provider hashicorp/azurerm version 4, for Ubuntu 24.04. First only the file main.tf with the terraform block, the provider with features, and the variables location (germanywestcentral), name (lunch) and my_ip, without a default for my_ip. Short and simple for a beginner, no docstrings and no comments. Do not run it. Show the whole code in your answer.
 
 2. network.tf (Agent mode):
 Next file, network.tf: the resource group lunch-rg, a virtual network 10.0.0.0/16, a subnet 10.0.1.0/24, a static public ip Standard, a network interface, and a network security group that lets in port 22 only from var.my_ip, and ports 80 and 443 from everywhere, connected to the network interface. Short and simple for a beginner, no docstrings and no comments. Do not run it. Show the whole code in your answer.
 
 3. vm.tf (Agent mode):
-Next file, vm.tf: azurerm_linux_virtual_machine lunch-vm with the size Standard_B2s, user emma, only an ssh key from ~/.ssh/id_ed25519.pub, no password, a 30 GB disk, the image Ubuntu 24.04 from Canonical, and custom_data from the file cloud-init.yaml. The output is the ssh command with the public ip. Short and simple for a beginner, no docstrings and no comments. Do not run it. Show the whole code in your answer.
+Next file, vm.tf: azurerm_linux_virtual_machine lunch-vm with the size Standard_D2als_v6, user emma, only an ssh key from ~/.ssh/id_ed25519.pub, no password, a 30 GB disk, the image Ubuntu 24.04 from Canonical, and custom_data from the file cloud-init.yaml. The output is the ssh command with the public ip. Short and simple for a beginner, no docstrings and no comments. Do not run it. Show the whole code in your answer.
 
 4. cloud-init.yaml (Agent mode):
 cloud-init.yaml for my new Ubuntu server: update the package list, install git, docker.io and docker-compose-v2, start docker, and put the user emma into the group docker. Short and simple for a beginner, no docstrings and no comments. Do not run it. Show the whole code in your answer.

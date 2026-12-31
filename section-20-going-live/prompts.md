@@ -188,7 +188,7 @@ What is Azure Container Apps, compared with my own Linux server? Three short poi
 Add a second job image to the workflow: it only runs on main after the tests are green, and it builds the Docker image and pushes it to ghcr.io with the GITHUB_TOKEN. Short and simple for a beginner, no docstrings and no comments. Do not run it. Show the whole code in your answer.
 
 3. The way to Azure (Ask mode):
-I want to bring my Docker image lunch to Azure Container Apps. Which az commands do I need, from az login to the finished address? Resource group lunch-rg in westeurope, app lunch-club, port 8000, public, with the secret SECRET_KEY. At most five commands. Do not change a file, and do not run anything.
+I want to bring my Docker image lunch to Azure Container Apps. Which az commands do I need, from az login to the finished address? Resource group lunch-rg in germanywestcentral, app lunch-club, port 8000, public, with the secret SECRET_KEY. At most five commands. Do not change a file, and do not run anything.
 
 4. At night (Ask mode):
 What does Azure Container Apps cost me, if nobody uses my app at night? Explain scale to zero in two short sentences, no prices. Do not change a file, and do not run anything.

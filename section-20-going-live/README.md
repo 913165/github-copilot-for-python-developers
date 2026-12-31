@@ -14,3 +14,8 @@ Every program is one small file. Open it in PyCharm and click **Run**.
 | 8. Deploying to Azure | - |
 
 All Copilot prompts of this section: [prompts.md](prompts.md)
+
+## When Azure says no
+
+- **"The selected region is currently not accepting new customers"**: West Europe is closed for new accounts. Take another region, for example `germanywestcentral`, in every command.
+- **"UNAUTHORIZED"** at `az containerapp create`: the image on GitHub is still private. Make it public in the settings of the package.
